@@ -14,7 +14,7 @@
 
   var form = document.querySelector('form.devis');
   if (!form) return;
-  var WA = '213661348273';
+  var WA = '213550020287';
   var MAIL = 'contact@etpbh-marouane.dz';
 
   function message() {

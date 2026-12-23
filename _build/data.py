@@ -2,9 +2,9 @@
 """Données du site ETPBH MAROUANE — source : Liste_materiel_ETPBH_MAROUANE.xlsx (situation au 26/10/2026)
 et Fiche_signaletique_ETPBH_MAROUANE.docx (dossier « Prospection grands comptes »)."""
 
-PHONE = "0661 34 82 73"
-PHONE_INTL = "+213661348273"
-WA = "213661348273"
+PHONE = "0550 02 02 87"
+PHONE_INTL = "+213550020287"
+WA = "213550020287"
 EMAIL = "contact@etpbh-marouane.dz"
 # Interlocuteurs par département (site : section Contact et pied de page)
 DEPTS = [("loc", [("+213558540506", "0558 54 05 06"), ("+213660447066", "0660 44 70 66")]),
